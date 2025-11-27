@@ -58,7 +58,7 @@ def get_llm():
     
     if openai_key:
         from langchain_openai import ChatOpenAI
-        return ChatOpenAI(model="gpt-4o-mini", temperature=0)
+        return ChatOpenAI(model="gpt-5-nano", temperature=0)
     elif google_key:
         from langchain_google_genai import ChatGoogleGenerativeAI
         return ChatGoogleGenerativeAI(model="gemini-2.0-flash-lite", temperature=0)
